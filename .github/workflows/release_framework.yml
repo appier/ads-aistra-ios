@@ -27,7 +27,7 @@ jobs:
     steps:
 
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
 
     # Create the release with the built-in token via gh (reliable with the
     # repo-scoped GITHUB_TOKEN; contents:write covers the tag + release + asset).
