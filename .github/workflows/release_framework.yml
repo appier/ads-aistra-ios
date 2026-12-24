@@ -1,14 +1,11 @@
 # Runs when an Aistra release PR is merged into main (head branch release-* /
 # prerelease-*): cuts the GitHub release — a plain semver tag <version> (e.g.
 # 2.0.0) plus a zipped Aistra.xcframework asset (AistraFramework.zip) for direct
-# download. Plain semver so SPM resolves it (`from: "1.0.0"`); the CocoaPods
-# podspec and direct download share the same tag.
+# download. Plain semver so SPM resolves it (`from: "1.0.0"`); direct
+# download shares the same tag.
 #
 # By design this repo stores NO secrets: the release is created with the
-# built-in, repo-scoped GITHUB_TOKEN via the GitHub CLI (`gh release`). The
-# CocoaPods trunk push (the only step that needs a real credential) is a
-# separate MANUAL workflow in the private source repo (iOS_deploy_pod.yml), so
-# no third-party secret ever lives here.
+# built-in, repo-scoped GITHUB_TOKEN via the GitHub CLI (`gh release`).
 name: Release framework
 
 on:
