@@ -25,10 +25,6 @@ Invoked by the source repo's release CI after it builds the signed framework.
 Create the Aistra SDK GitHub release — tags the plain version (e.g. `2.0.0`) and
 attaches a zipped `Aistra.xcframework` (`AistraFramework.zip`) for direct download.
 
-### ios pods_aistra_sdk
-
-Push the podspec to CocoaPods trunk.
-
 ----
 
 This README.md is auto-generated and will be re-generated every time [_fastlane_](https://fastlane.tools) is run.

@@ -4,24 +4,24 @@ Binary distribution of **Aistra**, Appier's device-signal SDK. The public module
 is `Aistra` (`import Aistra`), shipped as a signed `Aistra.xcframework`.
 
 This repo is generated from the private source repo
-`appier-ads-data-signal-ios`; only the built framework, podspec, and SPM
-manifest live here. Do not edit sources here — releases are opened as PRs by the
+`appier-ads-data-signal-ios`; only the built framework and SPM manifest
+live here. Do not edit sources here — releases are opened as PRs by the
 source repo's CI.
 
 ## Requirements
 
 - iOS 12.0+
-- Swift Package Manager (swift-tools 5.7.1 / Xcode 14.1+), CocoaPods, or a
-  manually embedded xcframework
+- Swift Package Manager (swift-tools 5.7.1 / Xcode 14.1+) or a manually embedded
+  xcframework
 - `Aistra.xcframework` is a dynamic framework that links these system
   frameworks: Foundation, UIKit, AVFoundation, CoreTelephony, Network,
-  AdSupport, AppTrackingTransparency, StoreKit and WebKit. SPM and CocoaPods add
-  them to your link line automatically.
+  AdSupport, AppTrackingTransparency, StoreKit and WebKit. SPM adds them to
+  your link line automatically.
 - The framework ships its own privacy manifest (`PrivacyInfo.xcprivacy`).
 
 ## Installation
 
-Aistra supports three integration paths.
+Aistra supports two integration paths.
 
 ### Swift Package Manager
 
@@ -47,22 +47,19 @@ targets: [
 ]
 ```
 
-### CocoaPods
-
-Add to your `Podfile`:
-
-```ruby
-pod 'AppierAistra'
-```
-
-then `pod install`. (The module is `Aistra` regardless of the pod name.)
-
 ### Direct download (manual)
 
 Download `AistraFramework.zip` from the
 [latest release](https://github.com/appier/ads-aistra-ios/releases), unzip it,
 and drag `Aistra.xcframework` into your target's **Frameworks, Libraries, and
 Embedded Content** with **Embed & Sign**.
+
+### Moving from CocoaPods
+
+New versions are no longer published to CocoaPods. Versions already published
+there still install. To move, remove `pod 'AppierAistra'` from your `Podfile`,
+run `pod install`, then add the package as above. `import Aistra` does not
+change.
 
 ## Usage
 
