@@ -10,7 +10,7 @@ source repo's CI.
 
 ## Requirements
 
-- iOS 12.0+
+- iOS 13.0+
 - Swift Package Manager (swift-tools 5.7.1 / Xcode 14.1+) or a manually embedded
   xcframework
 - `Aistra.xcframework` is a dynamic framework that links these system

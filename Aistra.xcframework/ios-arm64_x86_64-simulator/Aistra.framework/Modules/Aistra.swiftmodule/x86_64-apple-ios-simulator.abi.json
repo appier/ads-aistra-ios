@@ -1608,7 +1608,7 @@
       "kind": "StringLiteral",
       "offset": 718,
       "length": 7,
-      "value": "\"2.1.1\""
+      "value": "\"2.2.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-data-signal-ios\/appier-ads-data-signal-ios\/AppierAdsDataSignalSdk\/Sources\/AprXorEnc.swift",
@@ -1690,7 +1690,7 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-data-signal-ios\/appier-ads-data-signal-ios\/AppierAdsDataSignalSdk\/Sources\/DisplayInfo.swift",
       "kind": "Dictionary",
-      "offset": 2737,
+      "offset": 2701,
       "length": 2804,
       "value": "[(\"iPhone1,1\", (\"iPhone\", 163)), (\"iPhone1,2\", (\"iPhone 3G\", 163)), (\"iPhone2,1\", (\"iPhone 3GS\", 163)), (\"iPhone3,1\", (\"iPhone 4\", 326)), (\"iPhone3,2\", (\"iPhone 4\", 326)), (\"iPhone3,3\", (\"iPhone 4\", 326)), (\"iPhone4,1\", (\"iPhone 4S\", 326)), (\"iPhone4,2\", (\"iPhone 4S\", 326)), (\"iPhone4,3\", (\"iPhone 4S\", 326)), (\"iPhone5,1\", (\"iPhone 5\", 326)), (\"iPhone5,2\", (\"iPhone 5\", 326)), (\"iPhone5,3\", (\"iPhone 5C\", 326)), (\"iPhone5,4\", (\"iPhone 5C\", 326)), (\"iPhone6,1\", (\"iPhone 5S\", 326)), (\"iPhone6,2\", (\"iPhone 5S\", 326)), (\"iPhone7,2\", (\"iPhone 6\", 326)), (\"iPhone7,1\", (\"iPhone 6 Plus\", 401)), (\"iPhone8,1\", (\"iPhone 6S\", 326)), (\"iPhone8,2\", (\"iPhone 6S Plus\", 401)), (\"iPhone8,4\", (\"iPhone SE\", 326)), (\"iPhone9,1\", (\"iPhone 7\", 326)), (\"iPhone9,3\", (\"iPhone 7\", 326)), (\"iPhone9,2\", (\"iPhone 7 Plus\", 401)), (\"iPhone9,4\", (\"iPhone 7 Plus\", 401)), (\"iPhone10,1\", (\"iPhone 8\", 326)), (\"iPhone10,4\", (\"iPhone 8\", 326)), (\"iPhone10,2\", (\"iPhone 8 Plus\", 401)), (\"iPhone10,5\", (\"iPhone 8 Plus\", 401)), (\"iPhone10,3\", (\"iPhone X\", 458)), (\"iPhone10,6\", (\"iPhone X\", 458)), (\"iPhone11,2\", (\"iPhone XS\", 458)), (\"iPhone11,4\", (\"iPhone XS Max\", 458)), (\"iPhone11,6\", (\"iPhone XS Max\", 458)), (\"iPhone11,8\", (\"iPhone XR\", 326)), (\"iPhone12,1\", (\"iPhone 11\", 326)), (\"iPhone12,3\", (\"iPhone 11 Pro\", 458)), (\"iPhone12,5\", (\"iPhone 11 Pro Max\", 458)), (\"iPhone12,8\", (\"iPhone SE 2\", 326)), (\"iPhone13,1\", (\"iPhone 12 mini\", 476)), (\"iPhone13,2\", (\"iPhone 12\", 460)), (\"iPhone13,3\", (\"iPhone 12 Pro\", 460)), (\"iPhone13,4\", (\"iPhone 12 Pro Max\", 458)), (\"iPhone14,4\", (\"iPhone 13 mini\", 476)), (\"iPhone14,5\", (\"iPhone 13\", 460)), (\"iPhone14,2\", (\"iPhone 13 Pro\", 460)), (\"iPhone14,3\", (\"iPhone 13 Pro Max\", 458)), (\"iPhone14,6\", (\"iPhone SE 3\", 326)), (\"iPhone14,7\", (\"iPhone 14\", 460)), (\"iPhone14,8\", (\"iPhone 14 Plus\", 458)), (\"iPhone15,2\", (\"iPhone 14 Pro\", 460)), (\"iPhone15,3\", (\"iPhone 14 Pro Max\", 460)), (\"iPhone15,4\", (\"iPhone 15\", 460)), (\"iPhone15,5\", (\"iPhone 15 Plus\", 460)), (\"iPhone16,1\", (\"iPhone 15 Pro\", 460)), (\"iPhone16,2\", (\"iPhone 15 Pro Max\", 460)), (\"iPhone17,3\", (\"iPhone 16\", 460)), (\"iPhone17,4\", (\"iPhone 16 Plus\", 460)), (\"iPhone17,1\", (\"iPhone 16 Pro\", 460)), (\"iPhone17,2\", (\"iPhone 16 Pro Max\", 460)), (\"iPhone17,5\", (\"iPhone 16e\", 460)), (\"iPhone18,1\", (\"iPhone 17 Pro\", 460)), (\"iPhone18,2\", (\"iPhone 17 Pro Max\", 460)), (\"iPhone18,3\", (\"iPhone 17\", 460)), (\"iPhone18,4\", (\"iPhone Air\", 460))]"
     },

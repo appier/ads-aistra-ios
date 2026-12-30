@@ -10,7 +10,7 @@ import PackageDescription
 // link line automatically. Consume it as the `Aistra` library product.
 let package = Package(
     name: "Aistra",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v13)],
     products: [
         .library(
             name: "Aistra",
